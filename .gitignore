@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.streamlit/
+venv/
+.env
+fleet.db
